@@ -1,0 +1,23 @@
+# Compiled output
+bin/
+out/
+build/
+target/
+*.class
+
+# IDE
+.metadata/
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets and environment
+.env
+*.env
